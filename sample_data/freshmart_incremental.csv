@@ -1,0 +1,11 @@
+store_code,sku,product_name,brand,ean,pack_size,dept,mrp,stock_qty,image,discontinued
+HYD-001,SKU-100016,Daily Basket Salted Butter,Daily Basket,8900000010165,500 ml,DAIRY,145.30,120,https://cdn.freshmart.example/img/SKU-100016.jpg,
+BLR-001,SKU-100017,Daily  Basket  Full  Cream  Milk,Daily Basket,8900000010172,200 ml,dai,Rs. 438.95,3,https://cdn.freshmart.example/img/SKU-100017.jpg,
+HYD-001,SKU-100221,  Aurora Granola Bar  ,Aurora,8900000012213,1l,Snacks,583.25,120,https://cdn.freshmart.example/img/SKU-100221.jpg,
+BLR-001,SKU-100119,Sunrise Sunflower Oil,Sunrise,8900000011193,100 g,Staples,Rs. 325.85,12,https://cdn.freshmart.example/img/SKU-100119.jpg,
+BLR-001,SKU-100233,Greenleaf Aloe Soap,Greenleaf,8900000012336,1 l,pc,Rs. 681.15,3,https://cdn.freshmart.example/img/SKU-100233.jpg,
+BLR-002,SKU-100226,Daily Basket Salted Butter,Daily Basket,8900000012268,1 l,dai,₹ 46.95,0,https://cdn.freshmart.example/img/SKU-100226.jpg,
+BLR-002,SKU-100073,CRISPO FULL CREAM MILK,Crispo,8900000010738,500 g,DAIRY,Rs. 40.75,3,https://cdn.freshmart.example/img/SKU-100073.jpg,Y
+HYD-001,SKU-100173,HIMALAYA PURE FULL CREAM MILK,Himalaya Pure,8900000011735,100 G,dai,532.30,0,https://cdn.freshmart.example/img/SKU-100173.jpg,Y
+BLR-002,SKU-100234,FARMFRESH GREEK YOGURT,Farmfresh,8900000012343,500 ML,DAIRY,460.9,120,https://cdn.freshmart.example/img/SKU-100234.jpg,Y
+BLR-001,SKU-100226,Daily Basket Salted Butter,Daily Basket,8900000012268,1l,dairy,40.40,0,https://cdn.freshmart.example/img/SKU-100226.jpg,Y

@@ -1,0 +1,20 @@
+# European online grocer. Semicolon CSV in Latin-1, German headers, European decimal commas,
+# yes/no as ja/nein, and a single (online) store.
+merchant_id: mercato
+name: Mercato Europa
+format: csv
+currency: EUR
+price_unit: major
+csv: {delimiter: ";", encoding: latin-1}
+default_store_id: MERCATO-ONLINE
+product_id: {column: Artikelnr}
+fields:
+  name:      {column: Bezeichnung, transforms: [collapse_ws]}
+  brand:     {column: Marke, transforms: [collapse_ws]}
+  barcode:   {column: Barcode, transforms: [digits_only]}
+  category:  {column: Kategorie, transforms: [collapse_ws]}
+  price:     {column: Preis, transforms: [parse_price_eu]}
+  available:
+    column: Verfuegbar
+    value_map: {ja: "true", nein: "false"}
+    transforms: [to_bool]

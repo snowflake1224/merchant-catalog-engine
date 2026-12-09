@@ -1,0 +1,26 @@
+# Supermarket chain. Comma-separated CSV pulled from SFTP; prices are free-text rupees,
+# availability is a stock quantity, discontinued items are flagged in a column.
+merchant_id: freshmart
+name: FreshMart Supermarkets
+format: csv
+currency: INR
+price_unit: major
+csv: {delimiter: ",", encoding: utf-8-sig}
+store_id: {column: store_code}
+product_id: {column: sku}
+fields:
+  name:      {column: product_name, transforms: [collapse_ws, smart_title]}
+  brand:     {column: brand, transforms: [collapse_ws, smart_title]}
+  barcode:   {column: ean, transforms: [digits_only]}
+  size:      {column: pack_size, transforms: [normalize_size]}
+  category:
+    column: dept
+    value_map: {bev: Beverages, snk: Snacks, dai: Dairy, stp: Staples, pc: Personal Care}
+    transforms: [collapse_ws, smart_title]
+  image_url: {column: image, optional: true}
+  price:     {column: mrp, transforms: [parse_price]}
+  available: {column: stock_qty, transforms: [qty_to_bool]}
+delete_flag: {column: discontinued, transforms: [to_bool], optional: true}
+guard:
+  max_quarantine_ratio: 0.10
+  max_delete_ratio: 0.20

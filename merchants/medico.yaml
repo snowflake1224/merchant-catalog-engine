@@ -1,0 +1,21 @@
+# Pharmacy chain. Nested JSON, prices already in paise (minor units), stock as an enum string.
+merchant_id: medico
+name: Medico Pharmacies
+format: json
+json_records_path: products
+currency: INR
+price_unit: minor
+store_id: {column: store.id}
+product_id: {column: sku}
+fields:
+  name:      {column: title, transforms: [collapse_ws]}
+  brand:     {column: manufacturer, transforms: [collapse_ws]}
+  barcode:   {column: gtin, transforms: [digits_only]}
+  size:      {column: pack, transforms: [collapse_ws]}
+  category:  {column: category.name, transforms: [collapse_ws]}
+  price:     {column: pricing.amount_paise, transforms: [parse_price]}
+  available: {column: stock, transforms: [to_bool]}
+attributes:
+  prescription_required: {column: rx_required, transforms: [to_bool], optional: true}
+guard:
+  max_unavailable_ratio: 0.90

@@ -1,0 +1,43 @@
+{
+  "seed": 7,
+  "freshmart_v1": {
+    "clean_unique_rows": 613,
+    "injected_bad_rows": [
+      "missing_name",
+      "negative_price",
+      "non_numeric_price",
+      "bad_ean_checksum",
+      "malformed_short_row",
+      "duplicate_key_conflict"
+    ],
+    "bad_rows": 6,
+    "exact_duplicates": 1,
+    "rows_total": 620,
+    "stores": [
+      "BLR-001",
+      "BLR-002",
+      "HYD-001"
+    ]
+  },
+  "freshmart_v2": {
+    "rows": 600,
+    "removed_products": 11,
+    "new_products": 8,
+    "renamed_products": 3
+  },
+  "freshmart_incremental": {
+    "rows": 10,
+    "price_changes": 6,
+    "discontinued": 4
+  },
+  "freshmart_live_items_after_incremental": 596,
+  "medico_v1": {
+    "clean_rows": 120,
+    "bad_rows": 3,
+    "rows_total": 123
+  },
+  "mercato_v1": {
+    "rows_total": 80,
+    "bad_rows": 0
+  }
+}

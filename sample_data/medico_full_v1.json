@@ -1,0 +1,2465 @@
+{
+ "generated_at": "2026-12-01T06:00:00Z",
+ "products": [
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0000",
+   "title": "Paracetamol 500 mg (0)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070008",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 21630,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0000",
+   "title": "Paracetamol 500 mg (0)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070008",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 21730,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0001",
+   "title": "Ibuprofen 400 mg (1)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070015",
+   "pack": "100 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 43565,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0001",
+   "title": "Ibuprofen 400 mg (1)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070015",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 43665,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0002",
+   "title": "Cetirizine 10 mg (2)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070022",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 25760,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0002",
+   "title": "Cetirizine 10 mg (2)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070022",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 25860,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0003",
+   "title": "Vitamin C 500 mg (3)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070039",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 6435,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0003",
+   "title": "Vitamin C 500 mg (3)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070039",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 6535,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0004",
+   "title": "ORS Sachet (4)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070046",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 34420,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0004",
+   "title": "ORS Sachet (4)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070046",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 34520,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0005",
+   "title": "Antacid Gel (5)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070053",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 21805,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0005",
+   "title": "Antacid Gel (5)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070053",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 21905,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0006",
+   "title": "Cough Syrup (6)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070060",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 21535,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0006",
+   "title": "Cough Syrup (6)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070060",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 21635,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0007",
+   "title": "Hand Sanitizer 100 ml (7)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070077",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 12845,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0007",
+   "title": "Hand Sanitizer 100 ml (7)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070077",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 12945,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0008",
+   "title": "Multivitamin (8)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070084",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 22265,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0008",
+   "title": "Multivitamin (8)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070084",
+   "pack": "200 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 22365,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0009",
+   "title": "Zinc 50 mg (9)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070091",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 20210,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0009",
+   "title": "Zinc 50 mg (9)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070091",
+   "pack": "200 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 20310,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0010",
+   "title": "Paracetamol 500 mg (10)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070107",
+   "pack": "100 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 27660,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0010",
+   "title": "Paracetamol 500 mg (10)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070107",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 27760,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0011",
+   "title": "Ibuprofen 400 mg (11)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070114",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 37565,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0011",
+   "title": "Ibuprofen 400 mg (11)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070114",
+   "pack": "200 ml",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 37665,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0012",
+   "title": "Cetirizine 10 mg (12)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070121",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 37685,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0012",
+   "title": "Cetirizine 10 mg (12)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070121",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 37785,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0013",
+   "title": "Vitamin C 500 mg (13)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070138",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 28605,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0013",
+   "title": "Vitamin C 500 mg (13)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070138",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 28705,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0014",
+   "title": "ORS Sachet (14)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070145",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 23690,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0014",
+   "title": "ORS Sachet (14)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070145",
+   "pack": "100 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 23790,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0015",
+   "title": "Antacid Gel (15)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070152",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 15195,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0015",
+   "title": "Antacid Gel (15)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070152",
+   "pack": "100 ml",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 15295,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0016",
+   "title": "Cough Syrup (16)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070169",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 14500,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0016",
+   "title": "Cough Syrup (16)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070169",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 14600,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0017",
+   "title": "Hand Sanitizer 100 ml (17)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070176",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 2750,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0017",
+   "title": "Hand Sanitizer 100 ml (17)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070176",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 2850,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0018",
+   "title": "Multivitamin (18)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070183",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 5365,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0018",
+   "title": "Multivitamin (18)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070183",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 5465,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0019",
+   "title": "Zinc 50 mg (19)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070190",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 26075,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0019",
+   "title": "Zinc 50 mg (19)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070190",
+   "pack": "100 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 26175,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0020",
+   "title": "Paracetamol 500 mg (20)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070206",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 22510,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0020",
+   "title": "Paracetamol 500 mg (20)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070206",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 22610,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0021",
+   "title": "Ibuprofen 400 mg (21)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070213",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 20275,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0021",
+   "title": "Ibuprofen 400 mg (21)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070213",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 20375,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0022",
+   "title": "Cetirizine 10 mg (22)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070220",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 18725,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0022",
+   "title": "Cetirizine 10 mg (22)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070220",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 18825,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0023",
+   "title": "Vitamin C 500 mg (23)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070237",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 39635,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0023",
+   "title": "Vitamin C 500 mg (23)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070237",
+   "pack": "200 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 39735,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0024",
+   "title": "ORS Sachet (24)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070244",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 27715,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0024",
+   "title": "ORS Sachet (24)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070244",
+   "pack": "200 ml",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 27815,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0025",
+   "title": "Antacid Gel (25)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070251",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 7625,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0025",
+   "title": "Antacid Gel (25)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070251",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 7725,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0026",
+   "title": "Cough Syrup (26)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070268",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 29640,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0026",
+   "title": "Cough Syrup (26)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070268",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 29740,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0027",
+   "title": "Hand Sanitizer 100 ml (27)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070275",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 28610,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0027",
+   "title": "Hand Sanitizer 100 ml (27)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070275",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 28710,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0028",
+   "title": "Multivitamin (28)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070282",
+   "pack": "200 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 33235,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0028",
+   "title": "Multivitamin (28)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070282",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 33335,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0029",
+   "title": "Zinc 50 mg (29)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070299",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 24695,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0029",
+   "title": "Zinc 50 mg (29)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070299",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 24795,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0030",
+   "title": "Paracetamol 500 mg (30)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070305",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 35735,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0030",
+   "title": "Paracetamol 500 mg (30)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070305",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 35835,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0031",
+   "title": "Ibuprofen 400 mg (31)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070312",
+   "pack": "100 ml",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 29470,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0031",
+   "title": "Ibuprofen 400 mg (31)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070312",
+   "pack": "100 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 29570,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0032",
+   "title": "Cetirizine 10 mg (32)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070329",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 37115,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0032",
+   "title": "Cetirizine 10 mg (32)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070329",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 37215,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0033",
+   "title": "Vitamin C 500 mg (33)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070336",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 3455,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0033",
+   "title": "Vitamin C 500 mg (33)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070336",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 3555,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0034",
+   "title": "ORS Sachet (34)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070343",
+   "pack": "200 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 16945,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0034",
+   "title": "ORS Sachet (34)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070343",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 17045,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0035",
+   "title": "Antacid Gel (35)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070350",
+   "pack": "200 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 24745,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0035",
+   "title": "Antacid Gel (35)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070350",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 24845,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0036",
+   "title": "Cough Syrup (36)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070367",
+   "pack": "200 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 40970,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0036",
+   "title": "Cough Syrup (36)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070367",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 41070,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0037",
+   "title": "Hand Sanitizer 100 ml (37)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070374",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 28475,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0037",
+   "title": "Hand Sanitizer 100 ml (37)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070374",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 28575,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0038",
+   "title": "Multivitamin (38)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070381",
+   "pack": "200 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 20390,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0038",
+   "title": "Multivitamin (38)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070381",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 20490,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0039",
+   "title": "Zinc 50 mg (39)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070398",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 36255,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0039",
+   "title": "Zinc 50 mg (39)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070398",
+   "pack": "100 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 36355,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0040",
+   "title": "Paracetamol 500 mg (40)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070404",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 18410,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0040",
+   "title": "Paracetamol 500 mg (40)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070404",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 18510,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0041",
+   "title": "Ibuprofen 400 mg (41)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070411",
+   "pack": "100 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 22405,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0041",
+   "title": "Ibuprofen 400 mg (41)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070411",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 22505,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0042",
+   "title": "Cetirizine 10 mg (42)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070428",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 38770,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0042",
+   "title": "Cetirizine 10 mg (42)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070428",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 38870,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0043",
+   "title": "Vitamin C 500 mg (43)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070435",
+   "pack": "200 ml",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 23355,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0043",
+   "title": "Vitamin C 500 mg (43)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070435",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 23455,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0044",
+   "title": "ORS Sachet (44)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070442",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 16780,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0044",
+   "title": "ORS Sachet (44)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070442",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 16880,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0045",
+   "title": "Antacid Gel (45)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070459",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 30720,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0045",
+   "title": "Antacid Gel (45)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070459",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 30820,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0046",
+   "title": "Cough Syrup (46)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070466",
+   "pack": "100 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 14295,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0046",
+   "title": "Cough Syrup (46)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070466",
+   "pack": "200 ml",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 14395,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0047",
+   "title": "Hand Sanitizer 100 ml (47)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070473",
+   "pack": "100 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 35205,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0047",
+   "title": "Hand Sanitizer 100 ml (47)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070473",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 35305,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0048",
+   "title": "Multivitamin (48)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070480",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 42795,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0048",
+   "title": "Multivitamin (48)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070480",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 42895,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0049",
+   "title": "Zinc 50 mg (49)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070497",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 26210,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0049",
+   "title": "Zinc 50 mg (49)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070497",
+   "pack": "100 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 26310,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0050",
+   "title": "Paracetamol 500 mg (50)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070503",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 14300,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0050",
+   "title": "Paracetamol 500 mg (50)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070503",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 14400,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0051",
+   "title": "Ibuprofen 400 mg (51)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070510",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 34700,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0051",
+   "title": "Ibuprofen 400 mg (51)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070510",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 34800,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0052",
+   "title": "Cetirizine 10 mg (52)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070527",
+   "pack": "100 ml",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 30660,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0052",
+   "title": "Cetirizine 10 mg (52)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070527",
+   "pack": "200 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 30760,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0053",
+   "title": "Vitamin C 500 mg (53)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070534",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Pain Relief"
+   },
+   "pricing": {
+    "amount_paise": 42375,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0053",
+   "title": "Vitamin C 500 mg (53)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070534",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 42475,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0054",
+   "title": "ORS Sachet (54)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070541",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 33550,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0054",
+   "title": "ORS Sachet (54)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070541",
+   "pack": "100 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 33650,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0055",
+   "title": "Antacid Gel (55)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070558",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 31035,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0055",
+   "title": "Antacid Gel (55)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070558",
+   "pack": "200 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 31135,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0056",
+   "title": "Cough Syrup (56)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070565",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 35595,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0056",
+   "title": "Cough Syrup (56)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070565",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 35695,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0057",
+   "title": "Hand Sanitizer 100 ml (57)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070572",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Vitamins"
+   },
+   "pricing": {
+    "amount_paise": 15590,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0057",
+   "title": "Hand Sanitizer 100 ml (57)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070572",
+   "pack": "200 ml",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 15690,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0058",
+   "title": "Multivitamin (58)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070589",
+   "pack": "15 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 18690,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0058",
+   "title": "Multivitamin (58)",
+   "manufacturer": "MediTrust",
+   "gtin": "8900000070589",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 18790,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-0059",
+   "title": "Zinc 50 mg (59)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070596",
+   "pack": "200 ml",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 3880,
+    "currency": "INR"
+   },
+   "stock": "IN_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-0059",
+   "title": "Zinc 50 mg (59)",
+   "manufacturer": "Vita Health",
+   "gtin": "8900000070596",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Digestive"
+   },
+   "pricing": {
+    "amount_paise": 3980,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-BAD1",
+   "title": "Ibuprofen 400 mg (1)",
+   "manufacturer": "Cura Labs",
+   "gtin": "8900000070015",
+   "pack": "10 tablets",
+   "category": {
+    "name": "Allergy"
+   },
+   "pricing": {
+    "amount_paise": 43665,
+    "currency": "INR"
+   },
+   "stock": "MAYBE",
+   "rx_required": false
+  },
+  {
+   "store": {
+    "id": "MED-DEL-01",
+    "name": "Medico MED-DEL-01"
+   },
+   "sku": "M-BAD2",
+   "title": "",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070046",
+   "pack": "200 ml",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 34420,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  },
+  {
+   "store": {
+    "id": "MED-MUM-02",
+    "name": "Medico MED-MUM-02"
+   },
+   "sku": "M-BAD3",
+   "title": "Cough Syrup (6)",
+   "manufacturer": "Healwell",
+   "gtin": "8900000070061",
+   "pack": "1 sachet",
+   "category": {
+    "name": "Hygiene"
+   },
+   "pricing": {
+    "amount_paise": 21635,
+    "currency": "INR"
+   },
+   "stock": "OUT_OF_STOCK",
+   "rx_required": true
+  }
+ ]
+}
