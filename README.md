@@ -147,6 +147,18 @@ tests/               72 tests: transforms, mapping, ingestion, guard, rollback, 
 docs/                HLD · LLD · design decisions · operations runbook · resume & interview notes
 ```
 
+## Partner Onboarding and Operations Runbook
+
+Compact operator checklist. Full detail lives in [`docs/OPERATIONS.md`](docs/OPERATIONS.md).
+
+1. **Add a new merchant configuration.** Create `merchants/<merchant_id>.yaml` with source format, field mappings, and transforms. Confirm it appears in `python -m app.cli merchants`.
+2. **Map an unfamiliar CSV/JSON schema.** Point each required canonical field at a source path or transform; cover encodings (UTF-8 / Latin-1), decimal locales, money units (major vs paise), and enum stock values. Unit-test new transforms in `tests/test_transforms.py`.
+3. **Run a dry-run reconciliation.** `python -m app.cli ingest <merchant> <feed> --sync full --dry-run` (or `?dry_run=true` on the HTTP ingest endpoint). Inspect planned creates / updates / deletes without writing the live catalog.
+4. **Understand regression guard failures.** Read `regression_report.checks` on the run (`python -m app.cli report <run_id>` or `GET /runs/<id>`). Soft failures can be overridden with `--force` / approve; hard failures (e.g. empty feed) cannot.
+5. **Review quarantined records.** `python -m app.cli quarantine <run_id>` or `GET /runs/<id>/quarantine` for per-row, per-field rejection reasons to send back to a partner.
+6. **Approve and roll back feeds.** Soft-blocked run: `POST /runs/<id>/approve` then re-ingest with force. Undo the latest completed apply: `python -m app.cli rollback <run_id>` (change-log reverse; latest run only).
+7. **Troubleshoot failed ingestion.** Check HTTP status (`409` BLOCKED, `422` FAILED schema drift), run history (`python -m app.cli runs --merchant <id>`), stored feed copy under `data/feeds/`, and Prometheus `/metrics`. Re-run the same bytes to confirm checksum idempotency (`SKIPPED`).
+
 ## Documentation
 
 | Doc | Contents |
